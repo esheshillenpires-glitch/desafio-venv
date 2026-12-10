@@ -1,10 +1,15 @@
 a=0
 b=1
-tam = int(input("Digite o tamanho da sequência: "))
-print(a)
-print(b)
-for i in range(tam):
-    c=a+b
-    a=b
-    b=c
-    print(c)
+while True:
+    try:
+        tam=int(input("Digite o tamanho da sequencia: "))
+        i=0
+        while i<tam:
+            print(a)
+            c=a+b
+            a=b
+            b=c
+            i+=1
+        break
+    except ValueError:
+        print("Valor inválido!")
