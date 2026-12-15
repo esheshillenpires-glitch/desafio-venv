@@ -9,7 +9,7 @@ for i in range(tam):
 lista_par=[]
 lista_impar=[]
 
-for i in range(1,tam+1):
+for i in lista:
     if i%2==0:
         lista_par.append(i)
     else:
